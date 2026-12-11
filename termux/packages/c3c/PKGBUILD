@@ -1,7 +1,7 @@
 # Maintainer: Vitor Hugo Alves dos Santos
 
 pkgname=c3c
-pkgver=0.8.6
+pkgver=0.8.7
 pkgrel=1
 pkgdesc="Compiler for the C3 programming language (precompiled binary)"
 arch=('aarch64' 'x86_64')
